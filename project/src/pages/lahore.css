@@ -1,0 +1,232 @@
+.lahore-hotels-page {
+  padding: 40px 20px;
+  color: white;
+  min-height: 100vh;
+}
+
+/* Loading State */
+.loading-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 400px;
+  background-color: rgba(30, 30, 30, 0.95);
+  border-radius: 10px;
+  padding: 40px;
+  font-size: 1.2rem;
+  color: #ccc;
+  text-align: center;
+}
+
+/* Error State */
+.error-container {
+  text-align: center;
+  padding: 40px;
+  background-color: rgba(30, 30, 30, 0.95);
+  border-radius: 10px;
+}
+
+.error-container h2 {
+  color: #f44336;
+  margin-bottom: 15px;
+}
+
+.error-container p {
+  margin-bottom: 20px;
+  color: #ccc;
+}
+
+/* Back Button */
+.back-btn {
+  background-color: white;
+  color: black;
+  border: 2px solid white;
+  padding: 10px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: all 0.3s ease;
+  margin-bottom: 20px;
+}
+
+.back-btn:hover {
+  background-color: black;
+  color: white;
+  border: 2px solid white;
+}
+
+/* Page Title */
+.page-title {
+  text-align: center;
+  margin-bottom: 40px;
+  font-size: 2.5rem;
+  color: #00bcd4;
+}
+
+/* No Hotels State */
+.no-hotels {
+  text-align: center;
+  padding: 60px 20px;
+  background-color: rgba(30, 30, 30, 0.95);
+  border-radius: 10px;
+}
+
+.no-hotels p {
+  font-size: 1.2rem;
+  margin-bottom: 20px;
+  color: #ccc;
+}
+
+/* Hotel Card */
+.hotel-card {
+  margin-bottom: 50px;
+  background-color: rgba(30, 30, 30, 0.95);
+  border-radius: 10px;
+  padding: 25px;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.8);
+}
+
+.hotel-header {
+  margin-bottom: 25px;
+  padding-bottom: 15px;
+  border-bottom: 2px solid rgba(0, 188, 212, 0.3);
+}
+
+.hotel-name {
+  font-size: 2rem;
+  margin-bottom: 10px;
+  text-align: center;
+  color: #00bcd4;
+}
+
+.hotel-address,
+.hotel-phone {
+  text-align: center;
+  font-size: 1.5rem;
+  color:white;
+  margin: 5px 0;
+}
+
+/* No Rooms State */
+.no-rooms {
+  text-align: center;
+  padding: 40px;
+  background-color: rgba(255, 255, 255, 0.05);
+  border-radius: 8px;
+}
+
+.no-rooms p {
+  color: #ccc;
+  font-size: 1.1rem;
+}
+
+/* Rooms Container */
+.rooms-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 25px;
+  justify-content: center;
+}
+
+/* Room Card */
+.room-card {
+  background: white;
+  border-radius: 10px;
+  text-align: center;
+  padding: 20px;
+  transition: all 0.3s ease;
+  position: relative;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.room-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 16px rgba(0, 188, 212, 0.3);
+}
+
+/* Room Badge */
+.room-badge {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+}
+
+.available-badge {
+  background-color: #4caf50;
+  color: white;
+  padding: 5px 12px;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: bold;
+}
+
+.full-badge {
+  background-color: #f44336;
+  color: white;
+  padding: 5px 12px;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: bold;
+}
+
+/* Room Name */
+.room-name {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: black;
+  margin: 15px 0;
+  padding-top: 25px;
+}
+
+/* Room Details */
+.room-details {
+  margin: 15px 0;
+  text-align: left;
+  padding: 0 10px;
+}
+
+.room-details p {
+  color: #333;
+  margin: 8px 0;
+  font-size: 0.95rem;
+}
+
+.room-details strong {
+  color: #000;
+}
+
+/* Room Price */
+.room-price {
+  font-size: 1.8rem;
+  font-weight: bold;
+  color: #00bcd4;
+  margin: 15px 0;
+}
+
+/* Book Now Button */
+.book-now-btn {
+  background-color: #00bcd4;
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+  width: 100%;
+  margin-top: 10px;
+}
+
+.book-now-btn:hover:not(.disabled) {
+  background-color: #0097a7;
+  transform: scale(1.05);
+}
+
+.book-now-btn.disabled {
+  background-color: #ccc;
+  color: #666;
+  cursor: not-allowed;
+  opacity: 0.6;
+}

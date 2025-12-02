@@ -1,0 +1,195 @@
+.dashboard-container {
+  width: 95%;
+  max-width: 1200px;
+  margin: 30px auto;
+  
+  background-color: rgba(30, 30, 30, 0.95);
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.8);
+}
+
+/* Header */
+.dashboard-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 10px;
+  background: transparent;
+}
+
+.dashboard-header h1 {
+  font-size: 2rem;
+  color: #00bcd4;
+}
+
+.logout-btn {
+  padding: 8px 16px;
+  background-color: #e74c3c;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.logout-btn:hover {
+  background-color: #c0392b;
+}
+
+/* Tabs */
+.tabs {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+
+.tab {
+  padding: 10px 20px;
+  border: 1px solid #00bcd4;
+  border-radius: 8px;
+  background-color: rgba(255, 255, 255, 0.05);
+  color: #00bcd4;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.tab.active,
+.tab:hover {
+  background-color: #00bcd4;
+  color: #121212;
+}
+
+/* Add Button */
+.add-btn-container {
+  margin-bottom: 15px;
+}
+
+.add-btn {
+  padding: 8px 16px;
+  background-color: #27ae60;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.add-btn:hover {
+  background-color: #1e8449;
+}
+
+/* Table */
+.dashboard-table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: rgba(255, 255, 255, 0.05);
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 0 10px rgba(0, 188, 212, 0.2);
+}
+
+.dashboard-table th,
+.dashboard-table td {
+  padding: 12px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  text-align: left;
+  color: black;
+}
+
+.dashboard-table th {
+  background-color: #00bcd4;
+  color: #121212;
+  font-weight: 600;
+}
+
+/* Buttons */
+.action-btn {
+  padding: 5px 12px;
+  margin-right: 6px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  color: white;
+  transition: background 0.3s;
+}
+
+.action-btn.edit {
+  background-color: #f39c12;
+}
+
+.action-btn.edit:hover {
+  background-color: #d68910;
+}
+
+.action-btn.delete {
+  background-color: #e74c3c;
+}
+
+.action-btn.delete:hover {
+  background-color: #c0392b;
+}
+
+/* Modal */
+.modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(15, 15, 15, 0.8);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+}
+
+.modal-content {
+  background-color: rgba(40, 40, 40, 0.95);
+  padding: 25px 30px;
+  border-radius: 10px;
+  width: 90%;
+  max-width: 500px;
+}
+
+.modal-content h3 {
+  margin-bottom: 20px;
+  color: #00bcd4;
+  text-align: center;
+}
+
+.modal-form input{
+  width: 96%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border-radius: 6px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  background-color: rgba(30, 30, 30, 0.8);
+  color: #f0f0f0;
+}
+.modal-form select {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border-radius: 6px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  background-color: rgba(30, 30, 30, 0.8);
+  color: #f0f0f0;
+}
+
+.modal-actions {
+  display: flex;
+  justify-content: space-between;
+}
+
+.modal-actions .delete {
+  background-color: #e74c3c;
+  padding: 8px 16px;
+  border: none;
+  border-radius: 5px;
+}
+
+.modal-actions .delete:hover {
+  background-color: #c0392b;
+}

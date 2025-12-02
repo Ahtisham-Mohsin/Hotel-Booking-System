@@ -1,0 +1,95 @@
+.show{
+    display: flex;
+    margin-top: 40px !important;
+    margin: auto;
+    width: 90%;
+    height:500px;
+}
+
+
+.show img{
+    width: 100%; 
+}
+.showheading{
+    display: flex;
+    justify-content: center;
+    font-weight: bolder;
+    color: white;
+    font-size: 20px;
+    margin-top: 30px;
+}
+.details{
+    display: flex;
+    justify-content: space-evenly;
+    color: white;
+    font-size: 16px;
+    margin-top: 30px;
+    line-height: 1.5;
+}
+.roominterior{
+    display: flex;
+    justify-content: center;
+    font-weight: bolder;
+    color: white;
+    font-size: 20px;
+    margin-top: 50px; 
+}
+.roompics{
+    display: flex;
+    width: 90%;
+    margin: 40px 60px;
+    gap: 40px;
+}
+.roompics img{
+    width: 100%;
+}
+.roomcol1 {
+  width: 31%;
+  display: flex;
+  flex-direction: column;
+  gap: 45px;
+}
+.roomcol2 {
+  width: 69%;
+  padding-left: 10px;
+  display: flex;
+}
+.roomipics{
+     display: flex;
+    width: 90%;
+    margin: 50px 60px;
+    gap: 40px;
+}
+.roomipics img{
+    width: 100%;
+}
+.roomicol1 {
+  width: 32%;
+  display: flex;
+  flex-direction: column;
+  gap: 35px;
+  
+}
+.roomicol2 {
+  width: 68%;
+  display: flex;
+}
+.bt{
+    display: flex;
+    justify-content: center;
+}
+.bt button {
+ padding: 12px 30px;
+  border-radius: 30px;
+  font-weight: bold;
+  font-size: 18px;
+  background-color:white;
+   border: 2px solid white;
+  color:BLack;
+
+}
+
+.bt button:hover {
+  color: blue;
+}
+

@@ -1,0 +1,88 @@
+.navp {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 70px;
+  color: white;
+}
+
+.navp h2 {
+  font-weight: bolder;
+  font-size: 30px;
+}
+
+.lnk {
+  display: flex;
+  gap: 30px;
+  padding-top: 8px;
+  align-items: center; /* fixes vertical alignment of login/logout button */
+}
+
+.lnk a {
+  text-decoration: none;
+  color: white;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.dropdown {
+  position: relative;
+}
+
+.dropdown-menu {
+  position: absolute;
+  top: 25px;
+  left: -20px;
+  border-radius: 6px;
+  display: flex;
+  flex-direction: column;
+  width: 110px;
+  background-color: black;
+  z-index: 1;
+}
+
+.dropdown-menu a {
+  font-size: 18px;
+  font-weight: bolder;
+  padding: 8px 10px;
+  color: white;
+  text-decoration: none;
+}
+
+.dropdown-menu a:hover {
+  background-color: blue;
+}
+
+/* Login / Logout button styles */
+.log{
+padding-top: 8px;
+}
+.login-btn, .logout-btn {
+   padding: 5px 20px;
+  border-radius: 30px;
+  font-weight: bold;
+  font-size: 18px;
+  background-color: white;
+  border: 2px solid white;
+  color: black;
+  transition: 0.3s ease;
+  text-decoration: none;
+}
+
+.login-btn:hover, .logout-btn:hover {
+  background-color: black;
+  color: white;
+  cursor: pointer;
+}
+
+/* User role display next to logout button */
+.user-section {
+  display: flex;
+  align-items: center; /* ensures role text and logout button are aligned */
+  gap: 28px;
+}
+
+.user-role {
+  font-size: 16px;
+  font-weight: bold;
+  color: white;
+}

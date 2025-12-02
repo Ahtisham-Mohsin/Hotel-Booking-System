@@ -1,0 +1,215 @@
+.reservation-page {
+  width: 85%;
+  max-width: 1000px;
+  margin: 30px auto;
+  background-color: white;
+  color: black;
+  border-radius: 12px;
+  padding: 30px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+}
+
+/* Invalid Booking State */
+.invalid-booking {
+  text-align: center;
+  padding: 40px;
+}
+
+.invalid-booking h1 {
+  color: #f44336;
+  margin-bottom: 15px;
+}
+
+/* Payment Notice */
+.payment-notice {
+  background: linear-gradient(135deg, #e8f5e9 0%, #c8e6c9 100%);
+  padding: 20px 30px;
+  border-radius: 10px;
+  margin-bottom: 30px;
+  border: 2px solid #4caf50;
+  box-shadow: 0 2px 8px rgba(76, 175, 80, 0.2);
+}
+
+.payment-notice h3 {
+  margin: 0 0 12px 0;
+  color: #2e7d32;
+  font-size: 1.4rem;
+}
+
+.notice-highlight {
+  margin: 8px 0;
+  font-size: 1.1rem;
+  color: #1b5e20;
+  font-weight: bold;
+}
+
+.notice-details {
+  margin-top: 12px;
+}
+
+.notice-details p {
+  margin: 6px 0;
+  font-size: 0.95rem;
+  color: #2e7d32;
+  padding-left: 10px;
+}
+
+/* Headings */
+h1 {
+  text-align: center;
+  margin-bottom: 25px;
+  padding: 15px 40px;
+  color: #ffffff;
+  font-size: 2rem;
+}
+
+/* Booking Summary */
+.booking-summary {
+  margin-bottom: 35px;
+  border-radius: 10px;
+}
+.booking-summary h1{
+  color: #00bcd4;
+  font-weight: bolder;
+  font-size: 40px;
+}
+
+.summary-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 15px;
+}
+
+.summary-item {
+  background: rgba(0, 188, 212, 0.05);
+  padding: 15px;
+  border-radius: 8px;
+  border: 1px solid rgba(0, 188, 212, 0.2);
+}
+
+.summary-item strong {
+  display: block;
+  color: #00bcd4;
+  margin-bottom: 5px;
+  font-size: 0.9rem;
+}
+
+.summary-item:not(.total) {
+  color: #333;
+}
+
+.summary-item.total {
+  grid-column: span 4;
+  background: #00bcd4;
+  color: white;
+  font-size: 1.2rem;
+  text-align: center;
+  padding: 20px;
+}
+
+.summary-item.total strong {
+  color: white;
+  margin-bottom: 8px;
+  font-size: 1rem;
+}
+
+.total-amount {
+  display: block;
+  font-size: 2rem;
+  font-weight: bold;
+  margin-top: 5px;
+}
+
+/* Guest Details Form */
+.guest-details {
+  display: flex;
+  flex-direction: column;
+  padding: 25px 30px;
+}
+.guest-details h1{
+  color: #00bcd4;
+  font-weight: bolder;
+  font-size: 40px;
+}
+
+.guest-details label {
+  font-size: 1rem;
+  font-weight: bold;
+  color: #00bcd4;
+  margin-bottom: 8px;
+  margin-top: 15px;
+}
+
+.guest-details input,
+.guest-details textarea {
+  padding: 12px 15px;
+  margin-bottom: 10px;
+  background: white;
+  border: 2px solid #00bcd4;
+  border-radius: 8px;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+}
+
+.guest-details input:focus,
+.guest-details textarea:focus {
+  outline: none;
+  border-color: #0097a7;
+  box-shadow: 0 0 8px rgba(0, 188, 212, 0.3);
+}
+
+.guest-details input:disabled,
+.guest-details textarea:disabled {
+  background-color: #f5f5f5;
+  cursor: not-allowed;
+  opacity: 0.7;
+}
+
+.guest-details textarea {
+  resize: vertical;
+  min-height: 100px;
+  font-family: inherit;
+}
+
+/* Confirm Button */
+.confirm-btn {
+  width: 100%;
+  background-color: #00bcd4;
+  color: white;
+  border: 2px solid #00bcd4;
+  padding: 16px 24px;
+  font-size: 1.1rem;
+  font-weight: bold;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 20px;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.confirm-btn:hover:not(:disabled) {
+  background: white;
+  color: #00bcd4;
+  border-color: #00bcd4;
+  transform: scale(1.02);
+}
+
+.confirm-btn:disabled {
+  background-color: #ccc;
+  border-color: #ccc;
+  color: #666;
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+/* Terms Text */
+.terms {
+  text-align: center;
+  font-size: 0.85rem;
+  color: #666;
+  margin-top: 15px;
+  font-style: italic;
+}
